@@ -1,4 +1,4 @@
-# Object Detection + Distance Estimation for Robotics Navigation - Shivansh Sharma
+# Object Detection + Distance Estimation for Robotics Navigation 
 
 Detects navigation-relevant objects (cones, barriers, stop signs) and estimates
 how far away they are using basic camera geometry. Also includes some edge
@@ -77,6 +77,3 @@ in the terminal output when you run it, they'll depend on your hardware.
 - Didn't get to try structured pruning or a smaller backbone (mobilenet-style)
   due to time, just the dynamic quantization.
 
-## Contact Info
-
-- Name: Shivansh Sharma - Contact Number: +91-9355202912 - Email address: shivaansh07@gmail.com
