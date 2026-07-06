@@ -1,0 +1,4 @@
+train: /home/shivansh/Documents/simple_project/data/yolo_dataset/train/images
+val: /home/shivansh/Documents/simple_project/data/yolo_dataset/val/images
+nc: 10
+names: ['person', 'rider', 'car', 'truck', 'bus', 'train', 'motor', 'bike', 'traffic light', 'stop sign']
