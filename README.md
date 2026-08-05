@@ -14,7 +14,7 @@ deployment optimization (ONNX export + int8 quantization).
 
 ## Dataset note
 
-I used BDD100K (Kaggle: solesensei/solesensei_bdd100k) as instructed. One
+I used BDD100K (Kaggle: solesensei/solesensei_bdd100k) . One
 thing worth flagging: this dataset doesn't actually have cone, barrier, or
 stop sign as labeled classes. I checked this directly by scanning the label
 json for unique categories - the real classes are person, rider, car, truck,
